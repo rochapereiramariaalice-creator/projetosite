@@ -1,0 +1,204 @@
+:root {
+    --bg: #0a0a0a;
+    --card: #121212;
+    --accent: oklch(44.8% 0.119 151.328);
+    --white: #ffffff;
+    --gray: #555;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--white);
+    font-family: sans-serif;
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.highlight {
+    color: var(--accent);
+}
+
+.content-wrapper {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header-content {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    font-size: 0.65rem;
+    letter-spacing: 4px;
+    color: var(--gray);
+    font-weight: 800;
+}
+
+.agenda-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 100px;
+}
+
+.dia-treino {
+    text-decoration: none;
+    background: var(--card);
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.dia-treino:hover {
+    transform: scale(1.02);
+    background: #1a1a1a;
+}
+
+.workout-section {
+    padding-top: 80px; 
+    margin-bottom: 120px;
+    border-top: 1px solid #1a1a1a;
+}
+
+.workout-title {
+    font-size: 1.8rem;
+    font-weight: 900;
+}
+
+.exercise-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.exercise-card {
+    background: var(--card);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+}
+
+.dia-nome, .ex-details {
+    color: var(--accent);
+    font-weight: 900;
+}
+
+.treino-tipo, .ex-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: oklch(55.2% 0.016 285.938);
+}
+
+.ex-tag {
+    font-size: 0.6rem;
+    color: var(--gray);
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.btn-top {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    text-decoration: none;
+    color: var(--gray);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.btn-top:hover {
+    color: var(--accent);
+}
+
+.glossary-list li {
+    margin-bottom: 15px;
+    background: #1a1a1a;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.step-list {
+    padding-left: 20px; 
+}
+
+.step-list li {
+    margin-bottom: 8px;
+}
+.footer {
+    padding: 60px;
+    text-align: center;
+    
+}
+
+.footer-text {
+    font-size: 0.6rem;
+    color: oklch(55.2% 0.016 285.938);
+    letter-spacing: 2px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    
+
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),url('acd.avif'); 
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.nav-item {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    border: 1px solid oklch(44.8% 0.119 151.328); 
+    padding: 5px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+    
+}
+
+.nav-item:hover {
+    background-color: oklch(44.8% 0.119 151.328);
+    color: #000;
+}
